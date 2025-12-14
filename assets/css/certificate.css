@@ -1,0 +1,339 @@
+/*-----------------------------------*\
+  #CERTIFICATE PAGE STYLES
+\*-----------------------------------*/
+
+/* Certificate Hero Section */
+.certificate-hero {
+  padding-block-start: calc(var(--section-padding) + 50px);
+  padding-block-end: var(--section-padding);
+  background: linear-gradient(135deg, var(--cultured) 0%, var(--snow) 100%);
+  text-align: center;
+}
+
+.certificate-hero .hero-content {
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.certificate-hero .hero-title {
+  margin-block-end: 20px;
+}
+
+.certificate-hero .section-text {
+  color: var(--manatee);
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+/* Certificate Section */
+.certificate {
+  background-color: var(--white);
+}
+
+.certificate .title-wrapper {
+  text-align: center;
+  margin-block-end: 50px;
+}
+
+.certificate .section-text {
+  max-width: 600px;
+  margin-inline: auto;
+  color: var(--manatee);
+}
+
+.certificate-grid {
+  display: flex;
+  justify-content: center;
+  margin-block-start: 40px;
+}
+
+.certificate-card {
+  text-align: center;
+  padding: 40px 30px;
+  background-color: var(--cultured);
+  border-radius: var(--radius-8);
+  transition: var(--transition-1);
+  position: relative;
+  overflow: hidden;
+  max-width: 600px;
+  width: 100%;
+}
+
+.certificate-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.certificate-card:hover::before {
+  left: 100%;
+}
+
+.certificate-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-2);
+}
+
+.certificate-icon {
+  width: 80px;
+  height: 80px;
+  margin-inline: auto;
+  margin-block-end: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--cinnamon-satin);
+  color: var(--white);
+  border-radius: var(--radius-circle);
+  transition: var(--transition-1);
+}
+
+.certificate-card:hover .certificate-icon {
+  transform: rotateY(360deg);
+}
+
+.certificate-image {
+  width: 100%;
+  margin-block-end: 25px;
+  border-radius: var(--radius-8);
+  overflow: hidden;
+  box-shadow: var(--shadow-1);
+}
+
+.certificate-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: var(--transition-2);
+}
+
+.certificate-card:hover .certificate-image img {
+  transform: scale(1.05);
+}
+
+.certificate-icon ion-icon {
+  font-size: 4rem;
+}
+
+.certificate-title {
+  margin-block-end: 10px;
+}
+
+.certificate-issuer {
+  color: var(--manatee);
+  font-size: var(--fs-7);
+  margin-block-end: 5px;
+}
+
+.certificate-year {
+  color: var(--cinnamon-satin);
+  font-weight: var(--fw-700);
+  font-size: var(--fs-7);
+  margin-block-end: 15px;
+}
+
+.certificate-desc {
+  color: var(--black-coral);
+  font-size: var(--fs-8);
+  line-height: 1.6;
+  margin-block-end: 20px;
+  min-height: 80px;
+}
+
+.certificate-btn {
+  font-size: var(--fs-8);
+  padding: 10px 20px;
+  margin-top: 15px;
+}
+
+/* Skills Section */
+.certificate-skills {
+  background-color: var(--snow);
+}
+
+.certificate-skills .skills-content {
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.certificate-skills .section-title {
+  text-align: center;
+  margin-block-end: 15px;
+}
+
+.certificate-skills .section-text {
+  text-align: center;
+  color: var(--manatee);
+  max-width: 700px;
+  margin-inline: auto;
+  margin-block-end: 50px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.skill-category {
+  background-color: var(--white);
+  padding: 30px;
+  border-radius: var(--radius-8);
+  box-shadow: var(--shadow-1);
+  transition: var(--transition-1);
+}
+
+.skill-category:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-2);
+}
+
+.skill-category h3 {
+  color: var(--cinnamon-satin);
+  margin-block-end: 20px;
+  padding-block-end: 15px;
+  border-bottom: 2px solid var(--cultured);
+}
+
+.skill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skill-list li {
+  color: var(--black-coral);
+  font-size: var(--fs-7);
+  padding-left: 25px;
+  position: relative;
+}
+
+.skill-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--cinnamon-satin);
+  font-weight: var(--fw-700);
+}
+
+/* CTA Section */
+.certificate-cta {
+  background: linear-gradient(135deg, var(--cinnamon-satin) 0%, #b85a75 100%);
+  color: var(--white);
+}
+
+.certificate-cta .cta-card {
+  text-align: center;
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.certificate-cta .section-title {
+  color: var(--white);
+  margin-block-end: 20px;
+}
+
+.certificate-cta .section-text {
+  color: var(--white);
+  opacity: 0.9;
+  margin-block-end: 35px;
+}
+
+.certificate-cta .btn-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.certificate-cta .btn {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.certificate-cta .btn-primary {
+  background-color: var(--white);
+  color: var(--cinnamon-satin);
+}
+
+.certificate-cta .btn-primary:hover {
+  background-color: transparent;
+  color: var(--white);
+}
+
+.certificate-cta .btn-secondary:hover {
+  background-color: var(--white);
+  color: var(--cinnamon-satin);
+}
+
+/* Active navbar link */
+.navbar-link.active {
+  color: var(--cinnamon-satin);
+}
+
+/*-----------------------------------*\
+  #MEDIA QUERIES
+\*-----------------------------------*/
+
+@media (min-width: 575px) {
+  .certificate-card {
+    padding: 45px 40px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .certificate-hero {
+    padding-block-start: calc(var(--section-padding) + 70px);
+  }
+
+  .certificate .title-wrapper {
+    margin-block-end: 60px;
+  }
+
+  .certificate-desc {
+    min-height: 70px;
+  }
+}
+
+@media (min-width: 992px) {
+  .certificate-hero {
+    padding-block-start: calc(var(--section-padding) + 100px);
+  }
+
+  .certificate-card {
+    padding: 50px 45px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .certificate-desc {
+    min-height: 90px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .certificate-card {
+    padding: 55px 50px;
+    max-width: 700px;
+  }
+
+  .skills-grid {
+    gap: 40px;
+  }
+
+  .skill-category {
+    padding: 35px;
+  }
+}

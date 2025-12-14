@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Educational Tour - Julia Portfolio</title>
+  <meta name="description" content="Educational company tours and reflections - Julia Portfolio">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/company.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <svg width="64" height="24" viewBox="0 0 64 24" fill="none">
+          <text x="0" y="18" font-family="Manrope" font-weight="700" font-size="20" fill="#2C3E50">Emman</text>
+        </svg>
+      </a>
+
+      <nav class="navbar" id="navbar">
+        <div class="navbar-top">
+          <a href="index.html" class="logo">
+            <svg width="64" height="24" viewBox="0 0 64 24" fill="none">
+              <text x="0" y="18" font-family="Manrope" font-weight="700" font-size="20" fill="#fff">Julia</text>
+            </svg>
+          </a>
+          <button class="nav-close-btn" aria-label="close menu" id="navCloseBtn">
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+          <li><a href="index.html#hero" class="navbar-link">Home</a></li>
+          <li><a href="index.html#about" class="navbar-link">About</a></li>
+          <li><a href="index.html#project" class="navbar-link">Projects</a></li>
+          <li><a href="pictures.html" class="navbar-link">Pictures</a></li>
+          <li><a href="company.html" class="navbar-link active">Company</a></li>
+          <li><a href="certificate.html" class="navbar-link">Certificate</a></li>
+          <li><a href="index.html#contact" class="navbar-link">Contact</a></li>
+        </ul>
+
+        <div class="wrapper">
+          <a href="mailto:info@email.com" class="contact-link">info@email.com</a>
+          <a href="tel:001234567890" class="contact-link">00 (123) 456 78 90</a>
+        </div>
+
+        <ul class="social-list">
+          <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-dribbble"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-instagram"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-youtube"></ion-icon></a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-open-btn" aria-label="open menu" id="navOpenBtn">
+        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <div class="overlay" id="overlay"></div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <!-- HERO SECTION -->
+      <section class="company-hero">
+        <div class="container">
+          <div class="hero-content" data-reveal="top">
+            <h1 class="h1 hero-title">Educational Company Tours</h1>
+            <p class="hero-subtitle">Insights and reflections from visiting leading technology companies in the Philippines</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPANIES SECTION -->
+      <section class="section companies" id="companies">
+        <div class="container">
+          
+          <!-- Mata Technologies -->
+          <div class="company-card" data-reveal="bottom">
+            <div class="company-header">
+              <div class="company-logo">
+                <ion-icon name="cube-outline"></ion-icon>
+              </div>
+              <div class="company-title-group">
+                <h2 class="h2 company-name">Mata Technologies</h2>
+                <p class="company-location">
+                  <ion-icon name="location-outline"></ion-icon>
+                  Cebu City, Philippines
+                </p>
+              </div>
+            </div>
+            
+            <div class="company-body">
+              <div class="company-overview">
+                <h3 class="h4">Company Overview</h3>
+                <p>Mata Technologies is a software development company specializing in enterprise solutions, cloud computing, and digital transformation services. They work with both local and international clients to deliver custom software development, mobile applications, and IT consulting services. The company emphasizes agile methodologies and maintains a strong commitment to innovation and quality in every project they undertake.</p>
+              </div>
+
+              <div class="company-info-grid">
+                <div class="info-box">
+                  <ion-icon name="business-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Industry</span>
+                    <span class="info-value">Software Development</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="people-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Team Size</span>
+                    <span class="info-value">50+ Employees</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="trophy-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Specialization</span>
+                    <span class="info-value">Enterprise Solutions</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="company-services">
+                <h3 class="h4">Core Services</h3>
+                <ul class="service-list">
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Custom Software Development</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Enterprise Application Solutions</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Cloud Computing & Migration</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Mobile App Development</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> UI/UX Design Services</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> IT Consulting & Strategy</li>
+                </ul>
+              </div>
+
+              <div class="tour-reflection">
+                <div class="reflection-header">
+                  <ion-icon name="pencil-outline"></ion-icon>
+                  <h3 class="h4">Tour Reflection</h3>
+                </div>
+                <div class="reflection-content">
+                  <p>Visiting Mata Technologies was an enlightening experience that opened my eyes to the professional software development industry. The office tour showcased a modern workspace designed to foster creativity and collaboration, with open work areas, meeting rooms equipped with the latest technology, and dedicated spaces for team brainstorming sessions.</p>
+                  
+                  <p>During the tour, we observed their development team working on various projects using agile methodologies. The company representative explained their complete software development lifecycle, from initial client consultations through design, development, testing, and deployment. I was particularly impressed by their emphasis on code quality and their use of automated testing systems to ensure reliability.</p>
+                  
+                  <p>What struck me most was their client-centric approach. They demonstrated how they maintain constant communication with clients through project management tools and regular sprint reviews. The team showed us examples of enterprise applications they've built, including systems for inventory management, HR platforms, and e-commerce solutions. Their portfolio reflects versatility across different industries and technologies.</p>
+                  
+                  <p>The company culture emphasized continuous learning, with regular tech talks and training sessions for employees. They explained how staying current with emerging technologies like AI, blockchain, and cloud platforms is essential for remaining competitive. This visit reinforced my understanding that successful software companies balance technical excellence with strong business acumen and client relationships.</p>
+                </div>
+              </div>
+
+              <div class="company-status">
+                <h3 class="h4">Current Status</h3>
+                <p>Mata Technologies continues to grow as one of Cebu's leading tech companies. They've recently expanded their team to over 50 professionals and opened a new office in Manila. The company has secured several major international contracts and is recognized as one of the best places to work in Cebu's technology sector. Their focus on emerging technologies has positioned them well for continued growth and innovation.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- WorldTech Information Solution Inc -->
+          <div class="company-card" data-reveal="bottom">
+            <div class="company-header">
+              <div class="company-logo">
+                <ion-icon name="globe-outline"></ion-icon>
+              </div>
+              <div class="company-title-group">
+                <h2 class="h2 company-name">WorldTech Information Solution Inc</h2>
+                <p class="company-location">
+                  <ion-icon name="location-outline"></ion-icon>
+                  Manila, Philippines
+                </p>
+              </div>
+            </div>
+            
+            <div class="company-body">
+              <div class="company-overview">
+                <h3 class="h4">Company Overview</h3>
+                <p>WorldTech Information Solution Inc is a global IT consulting firm providing comprehensive technology solutions, business intelligence, and digital strategy services. With offices across the Asia-Pacific region, they specialize in helping businesses modernize their IT infrastructure and optimize processes through technology. The company serves clients ranging from startups to Fortune 500 companies across various industries.</p>
+              </div>
+
+              <div class="company-info-grid">
+                <div class="info-box">
+                  <ion-icon name="business-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Industry</span>
+                    <span class="info-value">IT Consulting</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="people-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Team Size</span>
+                    <span class="info-value">200+ Employees</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="trophy-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Specialization</span>
+                    <span class="info-value">Business Intelligence</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="company-services">
+                <h3 class="h4">Core Services</h3>
+                <ul class="service-list">
+                  <li><ion-icon name="checkmark-circle"></ion-icon> IT Consulting & Advisory</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Business Intelligence Solutions</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> System Integration Services</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Digital Transformation</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Data Analytics & Reporting</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Cybersecurity Solutions</li>
+                </ul>
+              </div>
+
+              <div class="tour-reflection">
+                <div class="reflection-header">
+                  <ion-icon name="pencil-outline"></ion-icon>
+                  <h3 class="h4">Tour Reflection</h3>
+                </div>
+                <div class="reflection-content">
+                  <p>The tour of WorldTech Information Solution Inc provided valuable insights into the world of IT consulting and how technology strategy impacts business outcomes. The company operates from a corporate office environment that reflects professionalism and efficiency, with specialized areas for different service lines including data analytics, cybersecurity, and business intelligence.</p>
+                  
+                  <p>We were introduced to their consulting methodology, which begins with thorough business analysis before recommending technology solutions. The presenters explained how they work with clients to understand pain points, assess existing systems, and develop comprehensive digital transformation roadmaps. They showed case studies of successful projects, including a major bank's core system migration and a retail chain's data analytics implementation.</p>
+                  
+                  <p>The tour included a visit to their data center operations room, where we saw how they manage and monitor client systems around the clock. The team demonstrated their business intelligence dashboards, showing real-time data visualizations that help clients make informed decisions. This highlighted the importance of presenting complex data in accessible, actionable formats.</p>
+                  
+                  <p>What impressed me most was their partnership approach with technology vendors like Microsoft, Oracle, and SAP. These partnerships enable them to offer certified implementation services and stay at the forefront of enterprise technology. The visit emphasized that IT consulting requires not just technical skills, but strong business acumen, communication abilities, and the capacity to understand diverse industry needs.</p>
+                </div>
+              </div>
+
+              <div class="company-status">
+                <h3 class="h4">Current Status</h3>
+                <p>WorldTech Information Solution Inc has successfully expanded across Southeast Asia with offices in multiple countries. The company now employs over 200 IT professionals and maintains strategic partnerships with major technology vendors. They've recently pivoted to focus on cloud migration and cybersecurity services, experiencing significant revenue growth. The company continues to be a preferred IT consulting partner for large enterprises throughout the region.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rivan IT Cebu -->
+          <div class="company-card" data-reveal="bottom">
+            <div class="company-header">
+              <div class="company-logo">
+                <ion-icon name="code-slash-outline"></ion-icon>
+              </div>
+              <div class="company-title-group">
+                <h2 class="h2 company-name">Rivan IT Cebu</h2>
+                <p class="company-location">
+                  <ion-icon name="location-outline"></ion-icon>
+                  Cebu City, Philippines
+                </p>
+              </div>
+            </div>
+            
+            <div class="company-body">
+              <div class="company-overview">
+                <h3 class="h4">Company Overview</h3>
+                <p>Rivan IT Cebu is a dynamic software development company focused on creating innovative web and mobile applications for startups and established businesses. They specialize in agile development methodologies and excel at rapidly turning ideas into functional products. The company is known for their expertise in custom software solutions, e-commerce platforms, and MVP development for emerging businesses.</p>
+              </div>
+
+              <div class="company-info-grid">
+                <div class="info-box">
+                  <ion-icon name="business-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Industry</span>
+                    <span class="info-value">Web & Mobile Development</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="people-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Team Size</span>
+                    <span class="info-value">20+ Employees</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="trophy-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Specialization</span>
+                    <span class="info-value">Rapid Prototyping</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="company-services">
+                <h3 class="h4">Core Services</h3>
+                <ul class="service-list">
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Custom Web Development</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Mobile Application Development</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> E-commerce Solutions</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> MVP & Prototype Development</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Website Maintenance & Support</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> API Development & Integration</li>
+                </ul>
+              </div>
+
+              <div class="tour-reflection">
+                <div class="reflection-header">
+                  <ion-icon name="pencil-outline"></ion-icon>
+                  <h3 class="h4">Tour Reflection</h3>
+                </div>
+                <div class="reflection-content">
+                  <p>The visit to Rivan IT Cebu offered a refreshing look at startup culture within the tech industry. Unlike the larger corporate environments we'd visited, Rivan IT operates in a more casual, collaborative workspace that encourages creativity and innovation. The open office layout features developers working side-by-side, with project boards displaying ongoing work using Kanban methodology.</p>
+                  
+                  <p>The team demonstrated their agile development process, walking us through how they handle a project from initial concept to launch. They showed real examples of MVPs they've built for startups, explaining how they prioritize features to deliver maximum value quickly. The emphasis on rapid iteration and continuous client feedback was evident in their workflow and project management approach.</p>
+                  
+                  <p>We observed a live coding session where developers discussed architectural decisions for a new e-commerce platform. This highlighted the collaborative nature of problem-solving in software development and how technical discussions lead to better solutions. The team also demonstrated their code review process, emphasizing the importance of maintaining code quality even when working under tight deadlines.</p>
+                  
+                  <p>What resonated with me was their passion for helping startups succeed. The founders shared stories of projects they've built that grew into successful businesses, showing genuine pride in contributing to the entrepreneurial ecosystem. This visit illustrated that smaller development shops can be just as impactful as large corporations, often providing more hands-on experience and direct involvement in product success.</p>
+                </div>
+              </div>
+
+              <div class="company-status">
+                <h3 class="h4">Current Status</h3>
+                <p>Rivan IT Cebu continues to thrive as a boutique software development firm. They've built a strong portfolio of successful projects and developed a reputation for delivering quality work within tight deadlines. The company has expanded their services to include DevOps and cloud infrastructure, growing their team to about 20 developers. They maintain strong relationships with the startup community and are known for their ability to bring innovative ideas to life efficiently.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Codechum -->
+          <div class="company-card" data-reveal="bottom">
+            <div class="company-header">
+              <div class="company-logo">
+                <ion-icon name="terminal-outline"></ion-icon>
+              </div>
+              <div class="company-title-group">
+                <h2 class="h2 company-name">Codechum</h2>
+                <p class="company-location">
+                  <ion-icon name="location-outline"></ion-icon>
+                  Remote / Philippines
+                </p>
+              </div>
+            </div>
+            
+            <div class="company-body">
+              <div class="company-overview">
+                <h3 class="h4">Company Overview</h3>
+                <p>Codechum is an innovative EdTech platform that provides interactive coding courses and programming challenges for students and professionals. The platform focuses on making programming education accessible and engaging through gamification, hands-on practice, and immediate feedback. Codechum offers comprehensive learning paths across various programming languages and is widely used by universities and coding bootcamps throughout the Philippines.</p>
+              </div>
+
+              <div class="company-info-grid">
+                <div class="info-box">
+                  <ion-icon name="business-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Industry</span>
+                    <span class="info-value">Education Technology</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="people-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">User Base</span>
+                    <span class="info-value">50,000+ Students</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="trophy-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Specialization</span>
+                    <span class="info-value">Interactive Learning</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="company-services">
+                <h3 class="h4">Core Services</h3>
+                <ul class="service-list">
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Interactive Coding Courses</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Programming Challenges & Exercises</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Auto-grading System</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Learning Path Development</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Educational Content Creation</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Institutional Partnerships</li>
+                </ul>
+              </div>
+
+              <div class="tour-reflection">
+                <div class="reflection-header">
+                  <ion-icon name="pencil-outline"></ion-icon>
+                  <h3 class="h4">Tour Reflection</h3>
+                </div>
+                <div class="reflection-content">
+                  <p>The virtual tour of Codechum provided fascinating insights into the EdTech industry and how technology is transforming education. As a remote-first company, they demonstrated their digital-first culture through an interactive online presentation that showcased their platform's capabilities and the technology behind their learning system.</p>
+                  
+                  <p>The founders explained their mission to democratize coding education by making it accessible to students regardless of their background or location. They demonstrated the platform's auto-grading system, which can instantly evaluate code submissions and provide meaningful feedback. This technology addresses a major challenge in programming education where manual grading is time-consuming and often delayed.</p>
+                  
+                  <p>We explored various learning paths on their platform, from beginner Python courses to advanced data structures and algorithms. The gamification elements, including achievements, progress tracking, and coding challenges, make learning engaging and motivate students to continue practicing. The instant feedback mechanism helps students learn from mistakes immediately, which is crucial for skill development.</p>
+                  
+                  <p>What impressed me most was their collaboration with educational institutions. They showed how professors integrate Codechum into their curricula to supplement traditional teaching methods. The analytics dashboard helps educators track student progress and identify areas where students struggle. This visit highlighted how technology can enhance education by providing personalized, scalable learning experiences that complement traditional instruction.</p>
+                </div>
+              </div>
+
+              <div class="company-status">
+                <h3 class="h4">Current Status</h3>
+                <p>Codechum has established itself as one of the leading programming education platforms in the Philippines with over 50,000 registered users. The platform has partnerships with more than 100 educational institutions and continues to expand its course offerings. Recent funding has enabled them to enhance their platform with AI-powered personalized learning paths and improved auto-grading algorithms. Codechum remains committed to making quality programming education accessible to all students.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- TaRSIER -->
+          <div class="company-card" data-reveal="bottom">
+            <div class="company-header">
+              <div class="company-logo">
+                <ion-icon name="radio-outline"></ion-icon>
+              </div>
+              <div class="company-title-group">
+                <h2 class="h2 company-name">TaRSIER</h2>
+                <p class="company-location">
+                  <ion-icon name="location-outline"></ion-icon>
+                  Cebu City, Philippines
+                </p>
+              </div>
+            </div>
+            
+            <div class="company-body">
+              <div class="company-overview">
+                <h3 class="h4">Company Overview</h3>
+                <p>TaRSIER (Telephone and Radio System Integrated Emergency Response) is a critical emergency response system that integrates telephone and radio communications for rapid emergency services coordination in Cebu City. The system provides a unified communication platform for police, fire departments, ambulance services, and disaster response teams, enabling efficient dispatch and real-time coordination during crisis situations. TaRSIER has significantly improved emergency response times and coordination across multiple agencies.</p>
+              </div>
+
+              <div class="company-info-grid">
+                <div class="info-box">
+                  <ion-icon name="business-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Industry</span>
+                    <span class="info-value">Public Safety Technology</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="people-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Coverage</span>
+                    <span class="info-value">Metro Cebu</span>
+                  </div>
+                </div>
+                <div class="info-box">
+                  <ion-icon name="trophy-outline"></ion-icon>
+                  <div>
+                    <span class="info-label">Specialization</span>
+                    <span class="info-value">Emergency Response</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="company-services">
+                <h3 class="h4">Core Services</h3>
+                <ul class="service-list">
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Emergency Call Management</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Integrated Radio Communication</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Real-time Dispatch System</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> GPS Tracking & Monitoring</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Multi-agency Coordination</li>
+                  <li><ion-icon name="checkmark-circle"></ion-icon> Incident Reporting & Analytics</li>
+                </ul>
+              </div>
+
+              <div class="tour-reflection">
+                <div class="reflection-header">
+                  <ion-icon name="pencil-outline"></ion-icon>
+                  <h3 class="h4">Tour Reflection</h3>
+                </div>
+                <div class="reflection-content">
+                  <p>Visiting the TaRSIER command center was perhaps the most impactful experience of all our company tours. Unlike commercial tech companies, TaRSIER operates in a high-stakes environment where technology directly impacts public safety and saves lives. The command center operates 24/7, with dispatchers monitoring emergency calls and coordinating responses across the entire metro area.</p>
+                  
+                  <p>We observed the emergency dispatch system in action, watching how incoming calls are quickly categorized, prioritized, and routed to appropriate responders. The system's interface is designed for clarity and speed, with large displays showing real-time locations of emergency vehicles, ongoing incidents, and resource availability. The dispatchers demonstrated how they can communicate simultaneously with police, fire, and medical units to coordinate complex emergency responses.</p>
+                  
+                  <p>The technical infrastructure behind TaRSIER is impressive, integrating multiple communication systems including landlines, mobile networks, and radio frequencies into a single platform. The GPS tracking system allows dispatchers to see the exact location of all emergency vehicles and send the closest available unit to any incident. The system also maintains detailed records of all incidents for analysis and improvement of emergency response procedures.</p>
+                  
+                  <p>This tour profoundly illustrated technology's role in public service and community safety. The dispatchers shared stories of emergencies where TaRSIER's rapid coordination made the difference between life and death. It reinforced that technology isn't just about business or convenience; it can be a critical tool for protecting communities and saving lives. The dedication of the personnel and the reliability requirements of the system taught me about the responsibility that comes with developing mission-critical software.</p>
+                </div>
+              </div>
+
+              <div class="company-status">
+                <h3 class="h4">Current Status</h3>
+                <p>TaRSIER has become an essential part of Cebu City's emergency response infrastructure and serves as a model for other cities in the Philippines. The system has been upgraded with modern features including mobile apps for field responders, enhanced GPS tracking, and integration with traffic management systems. Response times have improved by over 30% since implementation. The local government continues to invest in TaRSIER's development, with plans to expand coverage to neighboring municipalities and integrate additional emergency services.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CTA SECTION -->
+      <section class="section cta-section">
+        <div class="container">
+          <div class="cta-card" data-reveal="top">
+            <h2 class="h2 section-title">Interested in Learning More?</h2>
+            <p class="section-text">These educational tours shaped my understanding of the technology industry. Let's connect to discuss opportunities.</p>
+            <div class="btn-wrapper">
+              <a href="index.html#contact" class="btn btn-primary">Get In Touch</a>
+              <a href="index.html#project" class="btn btn-secondary">View Projects</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#project">Projects</a></li>
+            <li><a href="pictures.html">Pictures</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-title">More</h3>
+          <ul class="footer-links">
+            <li><a href="company.html">Company</a></li>
+            <li><a href="certificate.html">Certificate</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+    
+               
+                  <div class="footer-section">
+      <h3 class="footer-title">Follow Me</h3>
+      <ul class="social-list">
+        <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></icon></a></li>
+        <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></icon></a></li>
+        <li><a href="#" class="social-link"><ion-icon name="logo-dribbble"></icon></a></li>
+        <li><a href="#" class="social-link"><ion-icon name="logo-instagram"></icon></a></li>
+        <li><a href="#" class="social-link"><ion-icon name="logo-youtube"></icon></a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="copyright">© Emman Guillermo. All rights reserved.</p>
+  </div>
+</div></footer>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script>
+    // Navigation Toggle
+    const navOpenBtn = document.getElementById('navOpenBtn');
+    const navCloseBtn = document.getElementById('navCloseBtn');
+    const navbar = document.getElementById('navbar');
+    const overlay = document.getElementById('overlay');
+    const body = document.body;
+
+    const toggleNav = () => {
+      navbar.classList.toggle('active');
+      overlay.classList.toggle('active');
+      body.classList.toggle('nav-active');
+    };
+
+    navOpenBtn.addEventListener('click', toggleNav);
+    navCloseBtn.addEventListener('click', toggleNav);
+    overlay.addEventListener('click', toggleNav);
+
+    document.querySelectorAll('.navbar-link').forEach(link => {
+      link.addEventListener('click', () => {
+        if (navbar.classList.contains('active')) {
+          toggleNav();
+        }
+      });
+    });
+
+    // Header scroll effect
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 100) {
+        header.classList.add('active');
+      } else {
+        header.classList.remove('active');
+      }
+    });
+
+    // Reveal on scroll
+    const revealElements = document.querySelectorAll('[data-reveal]');
+    const revealOnScroll = () => {
+      revealElements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
+        if (rect.top < windowHeight - 100) {
+          el.classList.add('revealed');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+</body>
+</html>
